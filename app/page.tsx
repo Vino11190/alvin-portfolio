@@ -174,7 +174,8 @@ const projects = [
     image: "/asc-neighbourhood-dashboard.png",
     imageAlt:
       "Adult Social Care Neighbourhood Intelligence Power BI dashboard showing Southampton referral rates and executive summary",
-    github: "",
+    github: 
+    "https://github.com/Vino11190/asc-neighbourhood-intelligence",
   },
   {
     featured: "Machine Learning Project",
@@ -201,7 +202,8 @@ const projects = [
     image: "/financial-forecasting-results.png",
     imageAlt:
       "LSTM model strategy compared with a buy-and-hold baseline in the financial forecasting project",
-    github: "",
+    github: 
+    "https://github.com/Vino11190/Financial-Market-Machine-Learning-Trading-System",
   },
 ];
 
