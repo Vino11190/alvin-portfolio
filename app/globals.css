@@ -1562,3 +1562,16 @@ a {
     padding-bottom: 25px;
   }
 }
+/* RetailFlow case study */
+.retailCase { max-width: 960px; margin: 0 auto; padding: 72px 24px 100px; line-height: 1.75; color: var(--text-secondary); }
+.retailCase h1 { font-size: clamp(42px, 8vw, 72px); color: var(--text-heading); line-height: 1.2; margin: 16px 0; }
+.retailCase h2 { color: var(--text-heading); font-size: 26px; margin-bottom: 14px; }
+.retailCase section { margin-top: 44px; }
+.retailCase section ul:not(.projectTechnologies) { padding-left: 24px; list-style: disc; }
+.retailBack { display: inline-block; color: var(--accent); margin-bottom: 24px; text-decoration: underline; text-underline-offset: 4px; }
+.retailMetrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 32px 0; }
+.retailMetrics div { border: 1px solid #233554; border-radius: 8px; padding: 18px; }
+.retailMetrics strong { display: block; color: var(--accent); font-size: 32px; }
+.retailMetrics span { display: block; font-size: 14px; }
+.retailDiagram { width: 100%; height: auto; border: 1px solid #233554; border-radius: 8px; }
+@media (max-width: 540px) { .retailMetrics { grid-template-columns: 1fr; } }

@@ -81,6 +81,8 @@ const capabilities = [
       "Python",
       "SQL",
       "Pandas & NumPy",
+      "Apache Airflow / dbt",
+      "PostgreSQL / ETL & ELT",
       "Power BI",
       "Machine Learning",
       "TensorFlow / Keras",
@@ -100,6 +102,25 @@ const capabilities = [
 ];
 
 const projects = [
+  {
+    featured: "Featured Data Engineering Project",
+    title: "RetailFlow",
+    subtitle: "End-to-End Retail Data Engineering Platform",
+    description: "An independent engineering project demonstrating automated retail data ingestion, transformation, quality validation and analytics through a Bronze, Silver and Gold architecture.",
+    highlights: [
+      "Automated ETL/ELT pipelines and Airflow orchestration",
+      "Bronze, Silver and Gold data layers",
+      "SQL and dbt transformation and dimensional modelling",
+      "61 automated data quality checks",
+      "Six continuous integration jobs",
+      "PostgreSQL storage and reproducible Docker environment",
+    ],
+    technologies: ["Python", "SQL", "PostgreSQL", "Apache Airflow", "dbt", "Docker", "GitHub Actions"],
+    image: "/retailflow-architecture.png",
+    imageAlt: "RetailFlow conceptual architecture showing raw ingestion, validated transformations and analytics-ready data layers",
+    github: "https://github.com/Vino11190/RetailFlow",
+    caseStudy: "/projects/retailflow",
+  },
   {
     featured: "Featured AI & Automation Project",
     title: "Civic System",
@@ -400,6 +421,9 @@ export default function Home() {
                   </ul>
 
                   <div className="projectLinks">
+                    {"caseStudy" in project && project.caseStudy && (
+                      <a href={project.caseStudy}>View case study ↗</a>
+                    )}
                     {project.github ? (
                       <a
                         href={project.github}
